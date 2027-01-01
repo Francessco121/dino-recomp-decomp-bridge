@@ -6,10 +6,5 @@
 #define dll_200_ctor __dll200_dll_200_ctor
 #define dll_200_dtor __dll200_dll_200_dtor
 #define dll_200_projgfx_Spawn __dll200_dll_200_projgfx_Spawn
-#define rodata_0 __dll200_rodata_0
-#define rodata_4 __dll200_rodata_4
-#define rodata_8 __dll200_rodata_8
-#define rodata_C __dll200_rodata_C
-#define rodata_10 __dll200_rodata_10
 
 #endif //_DLL_200_RECOMP_H

@@ -6,11 +6,5 @@
 #define dll_191_ctor __dll191_dll_191_ctor
 #define dll_191_dtor __dll191_dll_191_dtor
 #define dll_191_projgfx_Spawn __dll191_dll_191_projgfx_Spawn
-#define rodata_0 __dll191_rodata_0
-#define rodata_4 __dll191_rodata_4
-#define rodata_8 __dll191_rodata_8
-#define rodata_C __dll191_rodata_C
-#define rodata_10 __dll191_rodata_10
-#define rodata_14 __dll191_rodata_14
 
 #endif //_DLL_191_RECOMP_H
