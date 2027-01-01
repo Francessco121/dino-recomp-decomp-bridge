@@ -6,8 +6,6 @@
 #define dll_166_ctor __dll166_dll_166_ctor
 #define dll_166_dtor __dll166_dll_166_dtor
 #define dll_166_modgfx_Spawn __dll166_dll_166_modgfx_Spawn
-#define rodata_0 __dll166_rodata_0
-#define rodata_4 __dll166_rodata_4
 #define data_0 __dll166_data_0
 #define data_D4 __dll166_data_D4
 #define data_164 __dll166_data_164

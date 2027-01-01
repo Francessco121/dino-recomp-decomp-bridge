@@ -6,9 +6,6 @@
 #define dll_179_ctor __dll179_dll_179_ctor
 #define dll_179_dtor __dll179_dll_179_dtor
 #define dll_179_modgfx_Spawn __dll179_dll_179_modgfx_Spawn
-#define rodata_0 __dll179_rodata_0
-#define rodata_4 __dll179_rodata_4
-#define rodata_8 __dll179_rodata_8
 #define data_0 __dll179_data_0
 #define data_D4 __dll179_data_D4
 #define data_174 __dll179_data_174

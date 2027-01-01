@@ -3,20 +3,20 @@
 #ifndef _DLL_15_RECOMP_H
 #define _DLL_15_RECOMP_H
 
-#define dll_15_ctor __dll15_dll_15_ctor
-#define dll_15_dtor __dll15_dll_15_dtor
-#define dll_15_Func_98 __dll15_dll_15_Func_98
-#define dll_15_Func_114 __dll15_dll_15_Func_114
-#define dll_15_Func_1464 __dll15_dll_15_Func_1464
-#define dll_15_Func_2BE4 __dll15_dll_15_Func_2BE4
-#define dll_15_Func_2BEC __dll15_dll_15_Func_2BEC
-#define dll_15_Func_2C7C __dll15_dll_15_Func_2C7C
-#define dll_15_func_344C __dll15_dll_15_func_344C
-#define dll_15_Func_3654 __dll15_dll_15_Func_3654
-#define dll_15_Func_3748 __dll15_dll_15_Func_3748
-#define dll_15_func_3774 __dll15_dll_15_func_3774
-#define dll_15_func_3B60 __dll15_dll_15_func_3B60
-#define dll_15_func_3BC8 __dll15_dll_15_func_3BC8
+#define projgfx_ctor __dll15_projgfx_ctor
+#define projgfx_dtor __dll15_projgfx_dtor
+#define projgfx_Func0 __dll15_projgfx_Func0
+#define projgfx_Func1 __dll15_projgfx_Func1
+#define projgfx_Func2 __dll15_projgfx_Func2
+#define projgfx_Func3 __dll15_projgfx_Func3
+#define projgfx_Func4 __dll15_projgfx_Func4
+#define projgfx_Func5 __dll15_projgfx_Func5
+#define projgfx_func_344C __dll15_projgfx_func_344C
+#define projgfx_Func6 __dll15_projgfx_Func6
+#define projgfx_Func7 __dll15_projgfx_Func7
+#define projgfx_func_3774 __dll15_projgfx_func_3774
+#define projgfx_func_3B60 __dll15_projgfx_func_3B60
+#define projgfx_func_3BC8 __dll15_projgfx_func_3BC8
 #define str_0 __dll15_str_0
 #define data_0 __dll15_data_0
 #define data_10 __dll15_data_10

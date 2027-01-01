@@ -6,12 +6,6 @@
 #define dll_185_ctor __dll185_dll_185_ctor
 #define dll_185_dtor __dll185_dll_185_dtor
 #define dll_185_modgfx_Spawn __dll185_dll_185_modgfx_Spawn
-#define rodata_0 __dll185_rodata_0
-#define rodata_4 __dll185_rodata_4
-#define rodata_8 __dll185_rodata_8
-#define rodata_C __dll185_rodata_C
-#define rodata_10 __dll185_rodata_10
-#define rodata_14 __dll185_rodata_14
 #define data_0 __dll185_data_0
 #define data_8C __dll185_data_8C
 #define data_D4 __dll185_data_D4

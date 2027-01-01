@@ -49,7 +49,6 @@
 #define dll_702_logic_state_10 __dll702_dll_702_logic_state_10
 #define dll_702_logic_state_11 __dll702_dll_702_logic_state_11
 #define str_0 __dll702_str_0
-#define str_1C __dll702_str_1C
 #define _data_0 __dll702__data_0
 #define sChargeEndModAnims __dll702_sChargeEndModAnims
 #define sWalkModAnims __dll702_sWalkModAnims

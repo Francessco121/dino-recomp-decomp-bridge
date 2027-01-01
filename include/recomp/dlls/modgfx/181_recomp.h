@@ -6,8 +6,6 @@
 #define dll_181_ctor __dll181_dll_181_ctor
 #define dll_181_dtor __dll181_dll_181_dtor
 #define dll_181_modgfx_Spawn __dll181_dll_181_modgfx_Spawn
-#define rodata_0 __dll181_rodata_0
-#define rodata_4 __dll181_rodata_4
 #define data_0 __dll181_data_0
 #define data_50 __dll181_data_50
 #define data_68 __dll181_data_68

@@ -15,13 +15,6 @@
 #define CFCrystal_func_288 __dll372_CFCrystal_func_288
 #define CFCrystal_func_11B8 __dll372_CFCrystal_func_11B8
 #define str_0 __dll372_str_0
-#define str_14 __dll372_str_14
-#define str_24 __dll372_str_24
-#define rodata_34 __dll372_rodata_34
-#define rodata_38 __dll372_rodata_38
-#define rodata_3C __dll372_rodata_3C
-#define rodata_40 __dll372_rodata_40
-#define rodata_44 __dll372_rodata_44
 #define data_0 __dll372_data_0
 #define data_C __dll372_data_C
 #define data_10 __dll372_data_10

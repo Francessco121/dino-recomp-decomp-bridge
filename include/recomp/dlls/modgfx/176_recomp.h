@@ -6,10 +6,6 @@
 #define dll_176_ctor __dll176_dll_176_ctor
 #define dll_176_dtor __dll176_dll_176_dtor
 #define dll_176_modgfx_Spawn __dll176_dll_176_modgfx_Spawn
-#define rodata_0 __dll176_rodata_0
-#define rodata_4 __dll176_rodata_4
-#define rodata_8 __dll176_rodata_8
-#define rodata_C __dll176_rodata_C
 #define data_0 __dll176_data_0
 #define data_D4 __dll176_data_D4
 #define data_174 __dll176_data_174

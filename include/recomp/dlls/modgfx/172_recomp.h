@@ -6,8 +6,6 @@
 #define dll_172_ctor __dll172_dll_172_ctor
 #define dll_172_dtor __dll172_dll_172_dtor
 #define dll_172_modgfx_Spawn __dll172_dll_172_modgfx_Spawn
-#define rodata_0 __dll172_rodata_0
-#define rodata_4 __dll172_rodata_4
 #define data_0 __dll172_data_0
 #define data_D4 __dll172_data_D4
 #define data_1B0 __dll172_data_1B0

@@ -3124,20 +3124,20 @@ relocs = [
 ]
 
 functions = [
-    { name = "__dll15_dll_15_ctor", vram = 0x8104A040, size = 0x50 },
-    { name = "__dll15_dll_15_dtor", vram = 0x8104A090, size = 0x48 },
-    { name = "__dll15_dll_15_Func_98", vram = 0x8104A0D8, size = 0x7C },
-    { name = "__dll15_dll_15_Func_114", vram = 0x8104A154, size = 0x1350 },
-    { name = "__dll15_dll_15_Func_1464", vram = 0x8104B4A4, size = 0x1780 },
-    { name = "__dll15_dll_15_Func_2BE4", vram = 0x8104CC24, size = 0x8 },
-    { name = "__dll15_dll_15_Func_2BEC", vram = 0x8104CC2C, size = 0x90 },
-    { name = "__dll15_dll_15_Func_2C7C", vram = 0x8104CCBC, size = 0x7D0 },
-    { name = "__dll15_dll_15_func_344C", vram = 0x8104D48C, size = 0x208 },
-    { name = "__dll15_dll_15_Func_3654", vram = 0x8104D694, size = 0xF4 },
-    { name = "__dll15_dll_15_Func_3748", vram = 0x8104D788, size = 0x2C },
-    { name = "__dll15_dll_15_func_3774", vram = 0x8104D7B4, size = 0x3EC },
-    { name = "__dll15_dll_15_func_3B60", vram = 0x8104DBA0, size = 0x68 },
-    { name = "__dll15_dll_15_func_3BC8", vram = 0x8104DC08, size = 0x2C8 },
+    { name = "__dll15_projgfx_ctor", vram = 0x8104A040, size = 0x50 },
+    { name = "__dll15_projgfx_dtor", vram = 0x8104A090, size = 0x48 },
+    { name = "__dll15_projgfx_Func0", vram = 0x8104A0D8, size = 0x7C },
+    { name = "__dll15_projgfx_Func1", vram = 0x8104A154, size = 0x1350 },
+    { name = "__dll15_projgfx_Func2", vram = 0x8104B4A4, size = 0x1780 },
+    { name = "__dll15_projgfx_Func3", vram = 0x8104CC24, size = 0x8 },
+    { name = "__dll15_projgfx_Func4", vram = 0x8104CC2C, size = 0x90 },
+    { name = "__dll15_projgfx_Func5", vram = 0x8104CCBC, size = 0x7D0 },
+    { name = "__dll15_projgfx_func_344C", vram = 0x8104D48C, size = 0x208 },
+    { name = "__dll15_projgfx_Func6", vram = 0x8104D694, size = 0xF4 },
+    { name = "__dll15_projgfx_Func7", vram = 0x8104D788, size = 0x2C },
+    { name = "__dll15_projgfx_func_3774", vram = 0x8104D7B4, size = 0x3EC },
+    { name = "__dll15_projgfx_func_3B60", vram = 0x8104DBA0, size = 0x68 },
+    { name = "__dll15_projgfx_func_3BC8", vram = 0x8104DC08, size = 0x2C8 },
 ]
 
 [[section]]
@@ -7805,7 +7805,7 @@ relocs = [
 functions = [
     { name = "__dll186_dll_186_ctor", vram = 0x81155024, size = 0xC },
     { name = "__dll186_dll_186_dtor", vram = 0x81155030, size = 0xC },
-    { name = "__dll186_dll_186_Func_18", vram = 0x8115503C, size = 0x28 },
+    { name = "__dll186_dll_186_projgfx_Spawn", vram = 0x8115503C, size = 0x28 },
 ]
 
 [[section]]
@@ -7823,7 +7823,7 @@ relocs = [
 functions = [
     { name = "__dll187_dll_187_ctor", vram = 0x81156024, size = 0xC },
     { name = "__dll187_dll_187_dtor", vram = 0x81156030, size = 0xC },
-    { name = "__dll187_dll_187_Func_18", vram = 0x8115603C, size = 0x4E8 },
+    { name = "__dll187_dll_187_projgfx_Spawn", vram = 0x8115603C, size = 0x4E8 },
 ]
 
 [[section]]
@@ -7841,7 +7841,7 @@ relocs = [
 functions = [
     { name = "__dll188_dll_188_ctor", vram = 0x81157024, size = 0xC },
     { name = "__dll188_dll_188_dtor", vram = 0x81157030, size = 0xC },
-    { name = "__dll188_dll_188_Func_18", vram = 0x8115703C, size = 0x438 },
+    { name = "__dll188_dll_188_projgfx_Spawn", vram = 0x8115703C, size = 0x438 },
 ]
 
 [[section]]
@@ -7859,7 +7859,7 @@ relocs = [
 functions = [
     { name = "__dll189_dll_189_ctor", vram = 0x81158024, size = 0xC },
     { name = "__dll189_dll_189_dtor", vram = 0x81158030, size = 0xC },
-    { name = "__dll189_dll_189_Func_18", vram = 0x8115803C, size = 0x8C8 },
+    { name = "__dll189_dll_189_projgfx_Spawn", vram = 0x8115803C, size = 0x8C8 },
 ]
 
 [[section]]
@@ -7877,7 +7877,7 @@ relocs = [
 functions = [
     { name = "__dll190_dll_190_ctor", vram = 0x81159024, size = 0xC },
     { name = "__dll190_dll_190_dtor", vram = 0x81159030, size = 0xC },
-    { name = "__dll190_dll_190_Func_18", vram = 0x8115903C, size = 0x4B8 },
+    { name = "__dll190_dll_190_projgfx_Spawn", vram = 0x8115903C, size = 0x4B8 },
 ]
 
 [[section]]
@@ -7895,7 +7895,7 @@ relocs = [
 functions = [
     { name = "__dll191_dll_191_ctor", vram = 0x8115A024, size = 0xC },
     { name = "__dll191_dll_191_dtor", vram = 0x8115A030, size = 0xC },
-    { name = "__dll191_dll_191_Func_18", vram = 0x8115A03C, size = 0x438 },
+    { name = "__dll191_dll_191_projgfx_Spawn", vram = 0x8115A03C, size = 0x438 },
 ]
 
 [[section]]
@@ -7913,7 +7913,7 @@ relocs = [
 functions = [
     { name = "__dll192_dll_192_ctor", vram = 0x8115B024, size = 0xC },
     { name = "__dll192_dll_192_dtor", vram = 0x8115B030, size = 0xC },
-    { name = "__dll192_dll_192_Func_18", vram = 0x8115B03C, size = 0x638 },
+    { name = "__dll192_dll_192_projgfx_Spawn", vram = 0x8115B03C, size = 0x638 },
 ]
 
 [[section]]
@@ -7931,7 +7931,7 @@ relocs = [
 functions = [
     { name = "__dll193_dll_193_ctor", vram = 0x8115C024, size = 0xC },
     { name = "__dll193_dll_193_dtor", vram = 0x8115C030, size = 0xC },
-    { name = "__dll193_dll_193_Func_18", vram = 0x8115C03C, size = 0x3B8 },
+    { name = "__dll193_dll_193_projgfx_Spawn", vram = 0x8115C03C, size = 0x3B8 },
 ]
 
 [[section]]
@@ -7949,7 +7949,7 @@ relocs = [
 functions = [
     { name = "__dll194_dll_194_ctor", vram = 0x8115D024, size = 0xC },
     { name = "__dll194_dll_194_dtor", vram = 0x8115D030, size = 0xC },
-    { name = "__dll194_dll_194_Func_18", vram = 0x8115D03C, size = 0x488 },
+    { name = "__dll194_dll_194_projgfx_Spawn", vram = 0x8115D03C, size = 0x488 },
 ]
 
 [[section]]
@@ -7967,7 +7967,7 @@ relocs = [
 functions = [
     { name = "__dll195_dll_195_ctor", vram = 0x8115E024, size = 0xC },
     { name = "__dll195_dll_195_dtor", vram = 0x8115E030, size = 0xC },
-    { name = "__dll195_dll_195_Func_18", vram = 0x8115E03C, size = 0x308 },
+    { name = "__dll195_dll_195_projgfx_Spawn", vram = 0x8115E03C, size = 0x308 },
 ]
 
 [[section]]
@@ -7985,7 +7985,7 @@ relocs = [
 functions = [
     { name = "__dll196_dll_196_ctor", vram = 0x8115F024, size = 0xC },
     { name = "__dll196_dll_196_dtor", vram = 0x8115F030, size = 0xC },
-    { name = "__dll196_dll_196_Func_18", vram = 0x8115F03C, size = 0x398 },
+    { name = "__dll196_dll_196_projgfx_Spawn", vram = 0x8115F03C, size = 0x398 },
 ]
 
 [[section]]
@@ -8003,7 +8003,7 @@ relocs = [
 functions = [
     { name = "__dll197_dll_197_ctor", vram = 0x81160024, size = 0xC },
     { name = "__dll197_dll_197_dtor", vram = 0x81160030, size = 0xC },
-    { name = "__dll197_dll_197_Func_18", vram = 0x8116003C, size = 0x408 },
+    { name = "__dll197_dll_197_projgfx_Spawn", vram = 0x8116003C, size = 0x408 },
 ]
 
 [[section]]
@@ -8021,7 +8021,7 @@ relocs = [
 functions = [
     { name = "__dll198_dll_198_ctor", vram = 0x81161024, size = 0xC },
     { name = "__dll198_dll_198_dtor", vram = 0x81161030, size = 0xC },
-    { name = "__dll198_dll_198_Func_18", vram = 0x8116103C, size = 0x2B8 },
+    { name = "__dll198_dll_198_projgfx_Spawn", vram = 0x8116103C, size = 0x2B8 },
 ]
 
 [[section]]
@@ -8039,7 +8039,7 @@ relocs = [
 functions = [
     { name = "__dll199_dll_199_ctor", vram = 0x81162024, size = 0xC },
     { name = "__dll199_dll_199_dtor", vram = 0x81162030, size = 0xC },
-    { name = "__dll199_dll_199_Func_18", vram = 0x8116203C, size = 0x528 },
+    { name = "__dll199_dll_199_projgfx_Spawn", vram = 0x8116203C, size = 0x528 },
 ]
 
 [[section]]
@@ -8057,7 +8057,7 @@ relocs = [
 functions = [
     { name = "__dll200_dll_200_ctor", vram = 0x81163024, size = 0xC },
     { name = "__dll200_dll_200_dtor", vram = 0x81163030, size = 0xC },
-    { name = "__dll200_dll_200_Func_18", vram = 0x8116303C, size = 0x498 },
+    { name = "__dll200_dll_200_projgfx_Spawn", vram = 0x8116303C, size = 0x498 },
 ]
 
 [[section]]
@@ -8075,7 +8075,7 @@ relocs = [
 functions = [
     { name = "__dll201_dll_201_ctor", vram = 0x81164024, size = 0xC },
     { name = "__dll201_dll_201_dtor", vram = 0x81164030, size = 0xC },
-    { name = "__dll201_dll_201_Func_18", vram = 0x8116403C, size = 0x488 },
+    { name = "__dll201_dll_201_projgfx_Spawn", vram = 0x8116403C, size = 0x488 },
 ]
 
 [[section]]
@@ -8093,7 +8093,7 @@ relocs = [
 functions = [
     { name = "__dll202_dll_202_ctor", vram = 0x81165024, size = 0xC },
     { name = "__dll202_dll_202_dtor", vram = 0x81165030, size = 0xC },
-    { name = "__dll202_dll_202_Func_18", vram = 0x8116503C, size = 0x4A8 },
+    { name = "__dll202_dll_202_projgfx_Spawn", vram = 0x8116503C, size = 0x4A8 },
 ]
 
 [[section]]
@@ -8111,7 +8111,7 @@ relocs = [
 functions = [
     { name = "__dll203_dll_203_ctor", vram = 0x81166024, size = 0xC },
     { name = "__dll203_dll_203_dtor", vram = 0x81166030, size = 0xC },
-    { name = "__dll203_dll_203_Func_18", vram = 0x8116603C, size = 0x498 },
+    { name = "__dll203_dll_203_projgfx_Spawn", vram = 0x8116603C, size = 0x498 },
 ]
 
 [[section]]
@@ -8129,7 +8129,7 @@ relocs = [
 functions = [
     { name = "__dll204_dll_204_ctor", vram = 0x81167024, size = 0xC },
     { name = "__dll204_dll_204_dtor", vram = 0x81167030, size = 0xC },
-    { name = "__dll204_dll_204_Func_18", vram = 0x8116703C, size = 0x958 },
+    { name = "__dll204_dll_204_projgfx_Spawn", vram = 0x8116703C, size = 0x958 },
 ]
 
 [[section]]
@@ -8147,7 +8147,7 @@ relocs = [
 functions = [
     { name = "__dll205_dll_205_ctor", vram = 0x81168024, size = 0xC },
     { name = "__dll205_dll_205_dtor", vram = 0x81168030, size = 0xC },
-    { name = "__dll205_dll_205_Func_18", vram = 0x8116803C, size = 0x8F8 },
+    { name = "__dll205_dll_205_projgfx_Spawn", vram = 0x8116803C, size = 0x8F8 },
 ]
 
 [[section]]
@@ -8165,7 +8165,7 @@ relocs = [
 functions = [
     { name = "__dll206_dll_206_ctor", vram = 0x81169024, size = 0xC },
     { name = "__dll206_dll_206_dtor", vram = 0x81169030, size = 0xC },
-    { name = "__dll206_dll_206_Func_18", vram = 0x8116903C, size = 0x2D8 },
+    { name = "__dll206_dll_206_projgfx_Spawn", vram = 0x8116903C, size = 0x2D8 },
 ]
 
 [[section]]
@@ -8183,7 +8183,7 @@ relocs = [
 functions = [
     { name = "__dll207_dll_207_ctor", vram = 0x8116A024, size = 0xC },
     { name = "__dll207_dll_207_dtor", vram = 0x8116A030, size = 0xC },
-    { name = "__dll207_dll_207_Func_18", vram = 0x8116A03C, size = 0x2E8 },
+    { name = "__dll207_dll_207_projgfx_Spawn", vram = 0x8116A03C, size = 0x2E8 },
 ]
 
 [[section]]
@@ -8201,7 +8201,7 @@ relocs = [
 functions = [
     { name = "__dll208_dll_208_ctor", vram = 0x8116B024, size = 0xC },
     { name = "__dll208_dll_208_dtor", vram = 0x8116B030, size = 0xC },
-    { name = "__dll208_dll_208_Func_18", vram = 0x8116B03C, size = 0x388 },
+    { name = "__dll208_dll_208_projgfx_Spawn", vram = 0x8116B03C, size = 0x388 },
 ]
 
 [[section]]
@@ -8219,7 +8219,7 @@ relocs = [
 functions = [
     { name = "__dll209_dll_209_ctor", vram = 0x8116C024, size = 0xC },
     { name = "__dll209_dll_209_dtor", vram = 0x8116C030, size = 0xC },
-    { name = "__dll209_dll_209_Func_18", vram = 0x8116C03C, size = 0x458 },
+    { name = "__dll209_dll_209_projgfx_Spawn", vram = 0x8116C03C, size = 0x458 },
 ]
 
 [[section]]

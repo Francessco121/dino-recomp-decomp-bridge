@@ -29,16 +29,6 @@
 #define RobotAnimPatrol_func_33E8 __dll381_RobotAnimPatrol_func_33E8
 #define RobotAnimPatrol_fireLfxEmitter __dll381_RobotAnimPatrol_fireLfxEmitter
 #define RobotAnimPatrol_updateLfxEmitter __dll381_RobotAnimPatrol_updateLfxEmitter
-#define str_1 __dll381_str_1
-#define str_38 __dll381_str_38
-#define rodata_74 __dll381_rodata_74
-#define rodata_78 __dll381_rodata_78
-#define rodata_90 __dll381_rodata_90
-#define rodata_94 __dll381_rodata_94
-#define rodata_98 __dll381_rodata_98
-#define rodata_9C __dll381_rodata_9C
-#define rodata_A0 __dll381_rodata_A0
-#define rodata_A4 __dll381_rodata_A4
 #define sLaserTris __dll381_sLaserTris
 #define data_20 __dll381_data_20
 #define data_2C __dll381_data_2C

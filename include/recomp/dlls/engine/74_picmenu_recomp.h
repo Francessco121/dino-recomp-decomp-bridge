@@ -22,12 +22,6 @@
 #define picmenu_calculate_items_to_redraw __dll74_picmenu_calculate_items_to_redraw
 #define picmenu_calculate_auto_width __dll74_picmenu_calculate_auto_width
 #define picmenu_generate_item_background __dll74_picmenu_generate_item_background
-#define str_1 __dll74_str_1
-#define str_2 __dll74_str_2
-#define str_3 __dll74_str_3
-#define str_4 __dll74_str_4
-#define str_5 __dll74_str_5
-#define str_6 __dll74_str_6
 #define sDefaultSounds __dll74_sDefaultSounds
 #define sTextures __dll74_sTextures
 #define sItems __dll74_sItems

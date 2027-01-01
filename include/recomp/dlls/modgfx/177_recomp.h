@@ -6,8 +6,6 @@
 #define dll_177_ctor __dll177_dll_177_ctor
 #define dll_177_dtor __dll177_dll_177_dtor
 #define dll_177_modgfx_Spawn __dll177_dll_177_modgfx_Spawn
-#define rodata_0 __dll177_rodata_0
-#define rodata_4 __dll177_rodata_4
 #define data_0 __dll177_data_0
 #define data_D4 __dll177_data_D4
 #define data_1B0 __dll177_data_1B0
