@@ -5483,8 +5483,6 @@ size = 0x5C0
 
 symbols = [
     { name = "__dll187_str_0", vram = 0x8115654C },
-    { name = "__dll187_rodata_40", vram = 0x8115658C },
-    { name = "__dll187_rodata_44", vram = 0x81156590 },
     { name = "__dll187_data_0", vram = 0x8115659C },
 ]
 
@@ -5495,9 +5493,6 @@ vram = 0x81157024
 size = 0x4B0
 
 symbols = [
-    { name = "__dll188_rodata_0", vram = 0x811574A0 },
-    { name = "__dll188_rodata_4", vram = 0x811574A4 },
-    { name = "__dll188_rodata_8", vram = 0x811574A8 },
 ]
 
 [[section]]
@@ -5507,17 +5502,7 @@ vram = 0x81158024
 size = 0x990
 
 symbols = [
-    { name = "__dll189_rodata_0", vram = 0x81158930 },
     { name = "__dll189_rodata_4", vram = 0x81158934 },
-    { name = "__dll189_rodata_8", vram = 0x81158938 },
-    { name = "__dll189_rodata_C", vram = 0x8115893C },
-    { name = "__dll189_rodata_10", vram = 0x81158940 },
-    { name = "__dll189_rodata_14", vram = 0x81158944 },
-    { name = "__dll189_rodata_18", vram = 0x81158948 },
-    { name = "__dll189_rodata_1C", vram = 0x8115894C },
-    { name = "__dll189_rodata_20", vram = 0x81158950 },
-    { name = "__dll189_rodata_24", vram = 0x81158954 },
-    { name = "__dll189_rodata_28", vram = 0x81158958 },
 ]
 
 [[section]]
@@ -5527,10 +5512,6 @@ vram = 0x81159024
 size = 0x530
 
 symbols = [
-    { name = "__dll190_rodata_0", vram = 0x8115951C },
-    { name = "__dll190_rodata_4", vram = 0x81159520 },
-    { name = "__dll190_rodata_8", vram = 0x81159524 },
-    { name = "__dll190_rodata_C", vram = 0x81159528 },
 ]
 
 [[section]]
@@ -5828,12 +5809,6 @@ symbols = [
     { name = "__dll210__rodata_F0", vram = 0x8118B568 },
     { name = "__dll210__rodata_120", vram = 0x8118B598 },
     { name = "__dll210__rodata_248", vram = 0x8118B6C0 },
-    { name = "__dll210_str_1", vram = 0x8118B6E4 },
-    { name = "__dll210_str_2", vram = 0x8118B6F8 },
-    { name = "__dll210_str_3", vram = 0x8118B710 },
-    { name = "__dll210_str_4", vram = 0x8118B720 },
-    { name = "__dll210_str_5", vram = 0x8118B730 },
-    { name = "__dll210_str_6", vram = 0x8118B740 },
     { name = "__dll210__rodata_2E0", vram = 0x8118B758 },
     { name = "__dll210__rodata_35C", vram = 0x8118B7D4 },
     { name = "__dll210__rodata_360", vram = 0x8118B7D8 },
@@ -6289,9 +6264,7 @@ symbols = [
     { name = "__dll210__bss_2", vram = 0x8118CA9A },
     { name = "__dll210__bss_4", vram = 0x8118CA9C },
     { name = "__dll210__bss_8", vram = 0x8118CAA0 },
-    { name = "__dll210__bss_10", vram = 0x8118CAA8 },
     { name = "__dll210__bss_14", vram = 0x8118CAAC },
-    { name = "__dll210__bss_18", vram = 0x8118CAB0 },
     { name = "__dll210__bss_1C", vram = 0x8118CAB4 },
     { name = "__dll210__bss_20", vram = 0x8118CAB8 },
     { name = "__dll210__bss_24", vram = 0x8118CABC },
@@ -6305,8 +6278,8 @@ symbols = [
     { name = "__dll210__bss_4C", vram = 0x8118CAE4 },
     { name = "__dll210__bss_50", vram = 0x8118CAE8 },
     { name = "__dll210__bss_54", vram = 0x8118CAEC },
-    { name = "__dll210__bss_58", vram = 0x8118CAF0 },
-    { name = "__dll210__bss_19C", vram = 0x8118CC34 },
+    { name = "__dll210_sStateFuncs", vram = 0x8118CAF0 },
+    { name = "__dll210_sAIStateFuncs", vram = 0x8118CC34 },
     { name = "__dll210__bss_1A0", vram = 0x8118CC38 },
     { name = "__dll210__bss_1A4", vram = 0x8118CC3C },
     { name = "__dll210__bss_1A8", vram = 0x8118CC40 },
@@ -6316,11 +6289,8 @@ symbols = [
     { name = "__dll210__bss_1B4", vram = 0x8118CC4C },
     { name = "__dll210__bss_1B8", vram = 0x8118CC50 },
     { name = "__dll210__bss_1BC", vram = 0x8118CC54 },
-    { name = "__dll210__bss_1C0", vram = 0x8118CC58 },
     { name = "__dll210__bss_1C8", vram = 0x8118CC60 },
-    { name = "__dll210__bss_1D0", vram = 0x8118CC68 },
     { name = "__dll210__bss_1DC", vram = 0x8118CC74 },
-    { name = "__dll210__bss_1E0", vram = 0x8118CC78 },
     { name = "__dll210__bss_1F8", vram = 0x8118CC90 },
     { name = "__dll210__bss_200", vram = 0x8118CC98 },
     { name = "__dll210__bss_202", vram = 0x8118CC9A },
@@ -6329,9 +6299,8 @@ symbols = [
     { name = "__dll210__bss_20C", vram = 0x8118CCA4 },
     { name = "__dll210__bss_210", vram = 0x8118CCA8 },
     { name = "__dll210__bss_21C", vram = 0x8118CCB4 },
-    { name = "__dll210__bss_220", vram = 0x8118CCB8 },
-    { name = "__dll210__bss_224", vram = 0x8118CCBC },
-    { name = "__dll210__bss_228", vram = 0x8118CCC0 },
+    { name = "__dll210_sProjectileActiveSpell", vram = 0x8118CCB8 },
+    { name = "__dll210_sProjectileFireFunc", vram = 0x8118CCBC },
 ]
 
 [[section]]
@@ -6510,13 +6479,10 @@ vram = 0x811B1044
 size = 0x1490
 
 symbols = [
-    { name = "__dll219_rodata_0", vram = 0x811B23EC },
-    { name = "__dll219_rodata_4", vram = 0x811B23F0 },
-    { name = "__dll219_rodata_8", vram = 0x811B23F4 },
     { name = "__dll219_data_0", vram = 0x811B23FC },
     { name = "__dll219_data_68", vram = 0x811B2464 },
-    { name = "__dll219_bss_0", vram = 0x811B248C },
-    { name = "__dll219_bss_10", vram = 0x811B249C },
+    { name = "__dll219_sStateFuncs", vram = 0x811B248C },
+    { name = "__dll219_sAIStateFuncs", vram = 0x811B249C },
 ]
 
 [[section]]
@@ -6649,33 +6615,10 @@ vram = 0x811C5044
 size = 0x31B0
 
 symbols = [
-    { name = "__dll229_rodata_0", vram = 0x811C8134 },
-    { name = "__dll229_rodata_4", vram = 0x811C8138 },
-    { name = "__dll229_rodata_8", vram = 0x811C813C },
-    { name = "__dll229_rodata_C", vram = 0x811C8140 },
-    { name = "__dll229_rodata_10", vram = 0x811C8144 },
-    { name = "__dll229_rodata_14", vram = 0x811C8148 },
-    { name = "__dll229_rodata_18", vram = 0x811C814C },
-    { name = "__dll229_rodata_1C", vram = 0x811C8150 },
-    { name = "__dll229_rodata_20", vram = 0x811C8154 },
-    { name = "__dll229_rodata_24", vram = 0x811C8158 },
-    { name = "__dll229_rodata_28", vram = 0x811C815C },
-    { name = "__dll229_rodata_2C", vram = 0x811C8160 },
-    { name = "__dll229_rodata_30", vram = 0x811C8164 },
-    { name = "__dll229_rodata_34", vram = 0x811C8168 },
-    { name = "__dll229_rodata_38", vram = 0x811C816C },
-    { name = "__dll229_rodata_3C", vram = 0x811C8170 },
-    { name = "__dll229_rodata_40", vram = 0x811C8174 },
-    { name = "__dll229_rodata_44", vram = 0x811C8178 },
-    { name = "__dll229_rodata_48", vram = 0x811C817C },
-    { name = "__dll229_rodata_4C", vram = 0x811C8180 },
-    { name = "__dll229_rodata_50", vram = 0x811C8184 },
-    { name = "__dll229_rodata_54", vram = 0x811C8188 },
-    { name = "__dll229_rodata_58", vram = 0x811C818C },
     { name = "__dll229_data_0", vram = 0x811C8194 },
     { name = "__dll229_data_8", vram = 0x811C819C },
-    { name = "__dll229_bss_0", vram = 0x811C81A4 },
-    { name = "__dll229_bss_8", vram = 0x811C81AC },
+    { name = "__dll229_sStateFuncs", vram = 0x811C81A4 },
+    { name = "__dll229_sAIStateFuncs", vram = 0x811C81AC },
     { name = "__dll229_bss_30", vram = 0x811C81D4 },
     { name = "__dll229_bss_C0", vram = 0x811C8264 },
     { name = "__dll229_bss_D8", vram = 0x811C827C },
@@ -6694,9 +6637,6 @@ size = 0x1270
 
 symbols = [
     { name = "__dll230_str_0", vram = 0x811CA1F8 },
-    { name = "__dll230_rodata_28", vram = 0x811CA220 },
-    { name = "__dll230_rodata_2C", vram = 0x811CA224 },
-    { name = "__dll230_rodata_30", vram = 0x811CA228 },
     { name = "__dll230_data_0", vram = 0x811CA238 },
     { name = "__dll230_data_1C", vram = 0x811CA254 },
     { name = "__dll230_bss_0", vram = 0x811CA268 },

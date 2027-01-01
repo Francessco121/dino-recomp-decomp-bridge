@@ -7,8 +7,6 @@
 #define dll_187_dtor __dll187_dll_187_dtor
 #define dll_187_projgfx_Spawn __dll187_dll_187_projgfx_Spawn
 #define str_0 __dll187_str_0
-#define rodata_40 __dll187_rodata_40
-#define rodata_44 __dll187_rodata_44
 #define data_0 __dll187_data_0
 
 #endif //_DLL_187_RECOMP_H
