@@ -6,10 +6,6 @@
 #define dll_203_ctor __dll203_dll_203_ctor
 #define dll_203_dtor __dll203_dll_203_dtor
 #define dll_203_projgfx_Spawn __dll203_dll_203_projgfx_Spawn
-#define rodata_0 __dll203_rodata_0
-#define rodata_4 __dll203_rodata_4
-#define rodata_8 __dll203_rodata_8
-#define rodata_C __dll203_rodata_C
 #define data_0 __dll203_data_0
 
 #endif //_DLL_203_RECOMP_H

@@ -6,10 +6,5 @@
 #define dll_209_ctor __dll209_dll_209_ctor
 #define dll_209_dtor __dll209_dll_209_dtor
 #define dll_209_projgfx_Spawn __dll209_dll_209_projgfx_Spawn
-#define rodata_0 __dll209_rodata_0
-#define rodata_4 __dll209_rodata_4
-#define rodata_8 __dll209_rodata_8
-#define rodata_C __dll209_rodata_C
-#define rodata_10 __dll209_rodata_10
 
 #endif //_DLL_209_RECOMP_H
